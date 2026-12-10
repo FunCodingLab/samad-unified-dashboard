@@ -1,0 +1,106 @@
+{
+  "app": "SamadUnified",
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-10T17:00:27.199Z",
+  "data": {
+    "selected_selfs": [
+      45,
+      42,
+      41,
+      29,
+      1,
+      37,
+      18,
+      30,
+      38,
+      36,
+      11,
+      4
+    ],
+    "favorite_selfs": [
+      1,
+      11,
+      30,
+      38,
+      4,
+      36
+    ],
+    "self_meta_map": {
+      "1": {
+        "alias": "مرکزی"
+      },
+      "4": {
+        "alias": "داخل"
+      },
+      "5": {
+        "archived": true
+      },
+      "7": {
+        "archived": true
+      },
+      "8": {
+        "archived": true
+      },
+      "9": {
+        "archived": true
+      },
+      "11": {
+        "alias": "مجیدیه"
+      },
+      "12": {
+        "archived": true
+      },
+      "13": {
+        "archived": true
+      },
+      "18": {
+        "alias": "آنتراکت"
+      },
+      "20": {
+        "archived": true
+      },
+      "24": {
+        "archived": true
+      },
+      "28": {
+        "archived": true
+      },
+      "29": {
+        "alias": "ویونا"
+      },
+      "30": {
+        "alias": "یونی"
+      },
+      "34": {
+        "archived": true
+      },
+      "36": {
+        "alias": "فروشگاه بسیج"
+      },
+      "38": {
+        "alias": "کلین"
+      },
+      "39": {
+        "archived": true
+      },
+      "41": {
+        "alias": "کاله"
+      },
+      "42": {
+        "alias": "ویونا روز"
+      },
+      "45": {
+        "alias": "دیلی مارکت"
+      }
+    },
+    "ui_prefs": {
+      "showCustomMenus": false,
+      "onlyMaxVoucher": true,
+      "toolbarCollapsed": true,
+      "showMissingMeals": false,
+      "showSummaryDetails": false
+    },
+    "bulk_menu_schemas": {},
+    "manual_menus": {}
+  }
+}
